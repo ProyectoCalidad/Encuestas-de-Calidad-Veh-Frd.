@@ -974,7 +974,7 @@ function renderAll(){
   pctBarChart('chartProvincia', countBy(surveyed,'provincia'), {color:COLORS.tealSoft, maxItems:7});
   pctBarChart('chartProblema', countBy(surveyed,'tipoProblema'), {color:COLORS.orange, maxItems:7});
   pctBarChart('chartDemora', countBy(surveyed,'tramoDemora'), {color:COLORS.tealSoft});
-  pctBarChart('chartTipoServicio', countBy(surveyed,'tipoMovil'), {color:COLORS.fordBlue});
+  pctBarChart('chartTipoServicio', countBy(surveyed,'tipoMovil'), {color:COLORS.fordBlue, maxItems:7});
   pctBarChart('chartKm', countBy(surveyed,'tramoKm'), {color:COLORS.orange});
 
   renderAccordion('accComentarios', records, 'categoriaComentario', 'comentario');
